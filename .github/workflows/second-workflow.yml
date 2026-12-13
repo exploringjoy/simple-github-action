@@ -1,0 +1,15 @@
+name: Second Workflow
+on: push
+jobs:
+    Hello-Job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Welcome
+              run: echo "Welcome to the code step by step"
+    Bye-Job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Bye
+              run: echo "Bye Bye"          
+            
+
